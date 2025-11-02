@@ -1,0 +1,21 @@
+package Day6;
+/*
+1) Declare an array
+2) Add values into array
+3) Find size of an array
+4) Read single value from an array
+5) read multiple values from an array
+*/
+public class TwoDimensionalArray {
+
+	public static void main(String[] args) {
+		
+		//declaring array
+		//Approach1
+		int a[][]=new int[3][2];
+		
+		
+
+	}
+
+}
